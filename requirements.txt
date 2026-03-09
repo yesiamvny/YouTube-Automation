@@ -1,0 +1,26 @@
+# YouTube Automation System - Dependencies
+# Install: pip install -r requirements.txt
+
+# AI Providers
+google-generativeai>=0.5.0
+openai>=1.12.0
+
+# Text-to-Speech
+edge-tts>=6.1.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Video Creation (FFmpeg wrapper)
+moviepy<2.0.0
+
+# Facebook Upload (uses requests, already listed below)
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# Async support
+aiofiles>=23.0.0
+
+# Utilities
+requests>=2.31.0

@@ -1,0 +1,49 @@
+{
+    "ai_provider": "gemini",
+    "content": {
+        "default_topic": "Technology and Innovation",
+        "script_style": "informative and engaging",
+        "target_audience": "general",
+        "language": "en",
+        "max_scenes": 8,
+        "min_scenes": 4
+    },
+    "tts": {
+        "voice": "en-US-ChristopherNeural",
+        "rate": "+0%",
+        "volume": "+0%",
+        "pitch": "+0Hz"
+    },
+    "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "format": "mp4",
+        "codec": "libx264",
+        "bitrate": "5000k",
+        "background_music_volume": 0.08,
+        "ken_burns_zoom": 1.15
+    },
+    "thumbnail": {
+        "width": 1280,
+        "height": 720,
+        "font_size": 60,
+        "font_color": "#FFFFFF",
+        "overlay_opacity": 150
+    },
+    "facebook": {
+        "default_privacy": "EVERYONE"
+    },
+    "paths": {
+        "ideas": "ideas",
+        "scripts": "scripts",
+        "audio": "audio",
+        "images": "images",
+        "videos": "videos",
+        "thumbnails": "thumbnails",
+        "logs": "logs",
+        "config": "config",
+        "temp": "temp",
+        "music": "music"
+    }
+}

@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+logs/*.log
+temp/*
+videos/*.mp4
+audio/*.mp3
+images/*.png
+thumbnails/*.png
+ideas/*.json
+scripts/*.json
+*.egg-info/
+venv/
+.venv/
